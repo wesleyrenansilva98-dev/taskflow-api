@@ -14,6 +14,7 @@
   "main": "server.js",
   "devDependencies": {},
   "scripts": {
+    "connection": "node src/config/connection.js",
     "dev": "node --watch server.js",
     "start": "node server.js"
   },
