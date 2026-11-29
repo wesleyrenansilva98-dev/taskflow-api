@@ -4,6 +4,8 @@ import helmet from "helmet";
 
 import { errHandler } from "../middlewares/global/errHandler.js";
 
+import user from "../routes/user/rts_user.js";
+
 const app = express();
 
 app.use(cors({
@@ -11,6 +13,7 @@ app.use(cors({
 }));
 app.use(helmet());
 app.use(express.json());
+app.use("/taskflow/user", user);
 app.use(errHandler);
 
 export default app;
