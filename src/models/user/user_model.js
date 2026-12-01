@@ -8,3 +8,11 @@ export async function createUserModel(name, email, passwordHash) {
    `, [name, email, passwordHash]
   );
 }
+
+export async function findByUserEmail(email) {
+  const { rows } = await pool.query(`
+    SELECT password, id FROM users
+    WHERE email = $1
+  `, [email]);
+  return rows[0];
+}

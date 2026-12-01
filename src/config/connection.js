@@ -18,4 +18,9 @@ const pool = new Pool({
   }
 });
 
+
+pool.on('error', (err) => {
+  console.error("correuum erro inesperado: ", err)
+});
+
 export default pool;
