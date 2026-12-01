@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
+import cookieParser from "cookie-parser";
 
 import { errHandler } from "../middlewares/global/errHandler.js";
 
@@ -8,6 +9,7 @@ import user from "../routes/user/rts_user.js";
 
 const app = express();
 
+app.use(cookieParser());
 app.use(cors({
   origin: "http://localhost:3365", credentials: true
 }));

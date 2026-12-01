@@ -5,7 +5,6 @@ export async function loginUserController(req, res, next) {
   try {
     const dados = req.body;
     const reqLogin = await loginUserService(dados);
-    console.log(reqLogin.token)
     res.cookie("access_token", reqLogin.token, CONFIG_COOKIE);
     return res.status(200).json({
       success: true,

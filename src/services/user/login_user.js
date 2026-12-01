@@ -16,8 +16,6 @@ export async function loginUserService(dados) {
   if (!searchUser || !isvalid) {
     throw new AppError("credenciais inválidas", undefined, "LOGIN_ERROR")
   }
-  console.log(searchUser.id);
   const token = generateJwt(searchUser.id);
-  console.log(token);
   return {token};
 }
