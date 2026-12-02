@@ -8,7 +8,7 @@ export function validate(schema) {
         field: issue.path.join("."),
         details: issue.message
       }));
-      throw new UserError("dados incorretos", msg);
+      throw new UserError("dados incorretos", msg, "USER_ERROR");
     }
     req.body = result.data;
     next();
