@@ -25,3 +25,11 @@ export async function searchUser(id) {
 
   return rows[0];
 }
+
+export async function deleteUserModel(id) {
+  await pool.query(`
+    DELETE FROM users
+    WHERE id = $1
+    RETURNING id
+  `, [id]);
+}

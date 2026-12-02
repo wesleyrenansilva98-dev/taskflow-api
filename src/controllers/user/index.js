@@ -2,10 +2,12 @@ import { createUserController } from "./signup_user.js";
 import { loginUserController } from "./login_user.js";
 import { logoutUserController } from "./logout_user.js";
 import { dadosUserController } from "./get_user.js";
+import { deleteUserController } from "./delete_user.js";
 
 export {
   createUserController,
   loginUserController,
   logoutUserController,
-  dadosUserController
+  dadosUserController,
+  deleteUserController
 }
