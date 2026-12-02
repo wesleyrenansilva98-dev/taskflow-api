@@ -9,9 +9,6 @@ export class UserError extends Error {
 
 export class AppError extends UserError {
   constructor(message, details, type = "ERROR_UNAUTHORIZED", status = 401) {
-    super(message);
-    this.details = details;
-    this.type = type;
-    this.status = status;
+    super(message, details, type, status);
   }
 }

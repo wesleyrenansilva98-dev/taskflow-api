@@ -9,7 +9,7 @@ const crt = path.resolve(__dirname, "../../prod-ca-2021.crt")
 
 const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
-  max: 3,
+  max: 2,
   connectionTimeoutMillis: 30000,
   idleTimeoutMillis: 20000,
   ssl: { 
@@ -17,7 +17,6 @@ const pool = new Pool({
     ca: fs.readFileSync(crt, "utf-8")
   }
 });
-
 
 pool.on('error', (err) => {
   console.error("correuum erro inesperado: ", err)
