@@ -13,6 +13,7 @@ export function errHandler(err, req, res, next) {
   console.error(err);
   return res.status(500).json({
     success: false,
+    errMsg: err.message,
     message: "Ocorreu um erro",
     type: "INTERNAL_ERROR"
   })
