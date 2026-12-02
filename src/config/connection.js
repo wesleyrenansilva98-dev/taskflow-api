@@ -9,7 +9,7 @@ const crt = path.resolve(__dirname, "../../prod-ca-2021.crt")
 
 const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
-  max: 20,
+  max: 3,
   connectionTimeoutMillis: 30000,
   idleTimeoutMillis: 20000,
   ssl: { 
