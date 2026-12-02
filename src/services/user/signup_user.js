@@ -12,6 +12,6 @@ export async function createUserService(dados) {
     if (error.code === "23505" && error.constraint === "users_email_key") {
       throw new UserError("dados existentes", DUPLICATE_EMAIL, "DUPLICATE_ERROR", 409)
     };
-    throw err;
+    throw error;
   }
 }
