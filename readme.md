@@ -20,6 +20,13 @@
 
 - JavaScript + Node.js
 
+### VERSÕES DAS TECNOLOGIAS
+
+ - Node V22.23.5
+ - Npm 10.9.1
+
+As versões das dependências se encontram no arquivo `package.json`, elas são instaladas automaticamente ao dar o comando `npm install`.
+
 ## FUNCIONALIDADES
 
 - [X] Cadastro usuário
@@ -43,7 +50,7 @@
 
 ### Acode mobile
 
- - Instale um plugin compativel com **PostgreSql**, recomendado **Postgresql
+ - Instale um plugin compatível com **PostgreSql**, recomendado **Postgresql
  do Sanjeet Kumar**.
  - Configurar a conexão com banco.
  - Abra o arquivo `src/database/taskflow.sql` é executar-lo clicando no triângulo ao lado dos três pontos.
@@ -56,7 +63,7 @@
 
 # INSTALAÇÃO
 
-## 1. Clonar repositórios
+## 1. Clonar repositório
 
 ```
  git clone https://github.com/wesleyrenansilva98-dev/taskflow-api.git
@@ -115,6 +122,7 @@
  Esse projeto tem como meio educacional com apredendizado na área Back-end.
  O projeto está sofrendo atualizações constante para melhorar a experiência.
  Não atualizada todo dia pois o projeto está sendo feito pelo celular.
+ 
 ## AUTOR
 
-Desenvolvido por Wesley Renan
+Desenvolvido por Wesley Renan.
