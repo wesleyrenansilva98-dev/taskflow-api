@@ -33,3 +33,21 @@ export async function deleteUserModel(id) {
     RETURNING id
   `, [id]);
 }
+
+export async function findByUserId(id) {
+  const { rows } = await pool.query(`
+    SELECT password FROM users
+    WHERE id = $1
+  `, [id]);
+  return rows[0];
+}
+
+export async function updatePasswordModel(newPasswordUser, id) {
+  const { rows } = await pool.query(`
+    UPDATE users
+    SET password = $1
+    WHERE id = $2
+    RETURNING id
+  `, [newPasswordUser, id]);
+  return rows[0];
+}

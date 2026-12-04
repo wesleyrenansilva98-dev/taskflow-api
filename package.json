@@ -1,7 +1,6 @@
 {
   "dependencies": {
     "argon2": "^0.45.2",
-    "autocannon": "^9.0.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
@@ -16,7 +15,6 @@
   "main": "server.js",
   "scripts": {
     "connection": "node src/config/connection.js",
-    "test": "node  signup-load-test.mjs",
     "dev": "node --watch server.js",
     "start": "node server.js"
   },
