@@ -13,7 +13,7 @@
  - Dotenv
  - Cookie-parser
  - Zod
- - helmet
+ - Helmet
  - Pg
 
 ## LINGUAGENS UTILIZADAS
@@ -39,18 +39,68 @@
 | DELETE | /delete | Deletar usuário |
 | PATCH | /updatePass | Atualizar senha|
 
-## CLONAGEM DO REPOSITÓRIO
+## BANCO DE Dados
+
+### Acode mobile
+
+ - Instale um plugin compativel com **PostgreSql**, recomendado **Postgresql
+ do Sanjeet Kumar**.
+ - Configurar a conexão com banco.
+ - Abra o arquivo `src/database/taskflow.sql` é executar-lo clicando no triângulo ao lado dos três pontos.
+
+### VScode
+
+  - Instale a extensão **PostgreSql da Microsoft**.
+  - Configurar a conexão com banco.
+  - Abra o arquivo `src/database/taskflow.sql` é execute as consultas.
+
+# INSTALAÇÃO
+
+## 1. Clonar repositórios
 
 ```
-  git clone https://github.com/wesleyrenansilva98-dev/taskflow-api.git
+ git clone https://github.com/wesleyrenansilva98-dev/taskflow-api.git
 ```
 
-## INSTALAR AS DEPENDÊNCIAS
+## 2. Entrar na pasta do projeto
 
 ```
- cd <nome_da_pasta>
- npm install
- npm start
+  cd <nome_da_pasta>
+```
+
+## 3. Instalar as dependências
+
+```
+  npm install
+```
+
+## 4. Configurar variáveis de ambiente
+
+```
+ PORT=
+ DATABASE_URL=
+ JWT_SECRET=
+ NODE_ENV=
+```
+
+## 5. Iniciar
+
+### 1.1 Testar conexão com banco
+
+```
+  npm run connection
+```
+
+### 1.2 Desenvolvimento
+
+```
+  npm run dev
+```
+
+### 1.3 Produção
+
+```
+  npm start
 ```
 
 ## PRÓXIMAS ATUALIZAÇÕES
@@ -64,7 +114,7 @@
 
  Esse projeto tem como meio educacional com apredendizado na área Back-end.
  O projeto está sofrendo atualizações constante para melhorar a experiência.
-
+ Não atualizada todo dia pois o projeto está sendo feito pelo celular.
 ## AUTOR
 
 Desenvolvido por Wesley Renan
