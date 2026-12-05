@@ -6,26 +6,24 @@
 
 ## TECNOLOGIAS UTILIZADAS
 
- - Express
- - Cors
- - Jsonwebtoken
- - Argon2
- - Dotenv
- - Cookie-parser
- - Zod
- - Helmet
- - Pg
+ | TECNOLOGIAS | DESCRIÇÃO |
+|---|---|
+| Express | Fremework flexível para Node.js |
+| Helmet | Middleware de segurança para cabeçalho HTTP. |
+| Argon2 | Hash de senha. |
+| Cors | Compartilhamento de recursos entre  diferentes origens. |
+| Jsonwebtoken | Autenticação do usuário. |
+| Dotenv | Carregar variáveis do ambiente |
+| Pg | Conexão com banco de dados. |
+| Zod | Validação dos dados. |
 
-## LINGUAGENS UTILIZADAS
+## LINGUAGEM UTILIZADA + AMBIENTE DE EXECUÇÃO
 
-- JavaScript + Node.js
-
-### VERSÕES DAS TECNOLOGIAS
-
+ - JavaScript
  - Node V22.23.5
  - Npm 10.9.1
 
-As versões das dependências se encontram no arquivo `package.json`, elas são instaladas automaticamente ao dar o comando `npm install`.
+As versões das dependências se encontram no arquivo `package.json`, elas são instaladas automaticamente ao executar o comando `npm install`.
 
 ## FUNCIONALIDADES
 
@@ -39,14 +37,12 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 
 | METODOS | ROTAS | DESCRIÇÃO |
 |---|---|---|
-| POST | /signup | Cadastro |
-| POST | /login | Login |
-| POST | /logout | Sair da conta |
-| GET | /me | Dados do usuário |
-| DELETE | /delete | Deletar usuário |
-| PATCH | /updatePass | Atualizar senha|
-
-## BANCO DE Dados
+| POST | taskflow/user/signup | Cadastro |
+| POST | taskflow/user/login | Login |
+| POST | taskflow/user/logout | Sair da conta |
+| GET | taskflow/user/me | Dados do usuário |
+| DELETE | taskflow/user/delete | Deletar usuário |
+| PATCH | taskflow/user/updatePass | Atualizar senha|
 
 ### Acode mobile
 
@@ -72,7 +68,7 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 ## 2. Entrar na pasta do projeto
 
 ```
-  cd <nome_da_pasta>
+  cd taskflow-api
 ```
 
 ## 3. Instalar as dependências
@@ -90,9 +86,33 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
  NODE_ENV=
 ```
 
+OBS: **Recomendado usar banco de dados do SupaBase pois na conexão e tradado o certificado CA.**
+
 ## 5. Iniciar
 
-### 1.1 Testar conexão com banco
+### 1.1 Testar conexão com banco + função
+
+Cole os comandos abaixo dentro do arquivo `src/config/connection.js`.
+
+```
+  import "dotenv/config";
+```
+
+```
+  async function msg() {
+    try {
+      const { rows } = await pool.query("SELECT NOW()");
+      console.log(rows[0]);
+    } catch (err) {
+      console.error("ERro na conexão: ", err)
+    } finally {
+     await pool.end();
+    }
+  }
+
+  msg();
+```
+Execute o comando abaixo no terminal.
 
 ```
   npm run connection

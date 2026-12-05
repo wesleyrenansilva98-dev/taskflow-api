@@ -22,12 +22,5 @@ pool.on('error', (err) => {
   console.error("correuum erro inesperado: ", err)
 });
 
-pool.on("connect", () => {
-  console.log("[DB] Nova conexão criada");
-});
-
-pool.on("remove", () => {
-  console.log("[DB] Conexão removida");
-});
 
 export default pool;
