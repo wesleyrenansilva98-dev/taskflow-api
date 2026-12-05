@@ -86,7 +86,7 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
  NODE_ENV=
 ```
 
-OBS: **Recomendado usar banco de dados do SupaBase pois na conexão e tradado o certificado CA.**
+OBS: **Recomendado usar banco de dados do SupaBase pois na conexão é tradado o certificado CA.**
 
 ## 5. Iniciar
 
@@ -104,7 +104,7 @@ Cole os comandos abaixo dentro do arquivo `src/config/connection.js`.
       const { rows } = await pool.query("SELECT NOW()");
       console.log(rows[0]);
     } catch (err) {
-      console.error("ERro na conexão: ", err)
+      console.error("Erro na conexão: ", err)
     } finally {
      await pool.end();
     }
