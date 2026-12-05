@@ -12,15 +12,24 @@ CREATE TABLE categories (
   category_name VARCHAR(30) NOT NULL,
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   UNIQUE(user_id, category_name)
-);
+); 
 
 CREATE TABLE tasks (
   task_id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   user_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-  category_task_id INT NOT NULL REFERENCES categories(category_id),
+  category_task_id INT NOT NULL REFERENCES categories(category_id) ON DELETE CASCADE,
   task_name VARCHAR(30) NOT NULL,
   description VARCHAR(250) DEFAULT '',
   progress INT NOT NULL CHECK (progress BETWEEN 0 AND 100),
   level_task INT NOT NULL CHECK (level_task BETWEEN 1 AND 3),
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE sessions (
+  id iNT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  user_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  jti UUID NOT NULL UNIQUE,
+  revoked BOOLEAN NOT NULL DEFAULT FALSE,
+  expires_at TIMESTAMPTZ NOT NULL,
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
