@@ -8,12 +8,13 @@
 
  | TECNOLOGIAS | DESCRIÇÃO |
 |---|---|
-| Express | Fremework flexível para Node.js |
+| Express | Fremework flexível para Node.js. |
 | Helmet | Middleware de segurança para cabeçalho HTTP. |
 | Argon2 | Hash de senha. |
 | Cors | Compartilhamento de recursos entre  diferentes origens. |
+| Cookie-parser | Permite enviar cookies para o servidor. |
 | Jsonwebtoken | Autenticação do usuário. |
-| Dotenv | Carregar variáveis do ambiente |
+| Dotenv | Carregar variáveis do ambiente. |
 | Pg | Conexão com banco de dados. |
 | Zod | Validação dos dados. |
 
@@ -37,12 +38,14 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 
 | METODOS | ROTAS | DESCRIÇÃO |
 |---|---|---|
-| POST | taskflow/user/signup | Cadastro |
-| POST | taskflow/user/login | Login |
-| POST | taskflow/user/logout | Sair da conta |
-| GET | taskflow/user/me | Dados do usuário |
-| DELETE | taskflow/user/delete | Deletar usuário |
-| PATCH | taskflow/user/updatePass | Atualizar senha|
+| POST | taskflow/user/signup | Cadastro do usuário.|
+| POST | taskflow/user/login | Login do usuário. |
+| POST | taskflow/user/logout | Sair da conta. |
+| GET | taskflow/user/me | Dados do usuário. |
+| DELETE | taskflow/user/delete | Deletar usuário. |
+| PATCH | taskflow/user/updatePass | Atualizar senha. |
+
+## TABELAS DO BANCO DE DADOS
 
 ### Acode mobile
 
