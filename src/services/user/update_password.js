@@ -20,6 +20,5 @@ export async function updatePasswordUserService(dados, id) {
 
   const newPasswordUser = await argon2.hash(newPassword, PASSWORDCONFIG);
 
-  const data = await updatePasswordModel(newPasswordUser, id);
-  return data;
+  await updatePasswordModel(newPasswordUser, id);
 }

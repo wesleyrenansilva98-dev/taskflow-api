@@ -18,3 +18,7 @@ export const passwordUpdate = z.object({
   message: "nova senha precisa ser diferente da atual",
   path: ["newPassword"]
 });
+
+export const emailUpdate = z.object({
+  newEmail: z.string({error: "email novo é obrigatório"}).trim().email("formato inválido").max(254, "email muito longo")
+});
