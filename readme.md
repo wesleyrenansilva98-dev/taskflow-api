@@ -7,12 +7,12 @@
 ## LAST UPDATE V2.2.1
 
  - [X] Adicionado sessão do usuário.
- - [X] Sessão do usuário agora e registrada no banco.
- - [X] Ao deletar o usuário os itens relacionados a ele será excluido automaticamente.
- - [X] Models da sessão totalmente open source.
+ - [X] Sessão do usuário agora é registrada no banco.
+ - [X] Ao deletar o usuário os itens relacionados a ele sarão excluídos automaticamente.
  - [X] Middleware de autenticação do usuário atualizado.
  - [X] Adicionado criação de categorias.
  - [X] Adicionado listagem de categorias do usuário cada uma com as suas.
+ - [X] Adicionado nova tabelas no arquivo `src/database/taskflow.sql`.
 
 ## TECNOLOGIAS UTILIZADAS
 
@@ -38,11 +38,18 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 
 ## FUNCIONALIDADES
 
-- [X] Cadastro usuário
-- [X] Login usuário
-- [X] Logout usuário
-- [X] Deletar usuário
-- [X] Atualizar senha
+  ### Usuário
+  - [X] Cadastro usuário.
+  - [X] Login usuário.
+  - [X] Sessão do usuário controlada.
+  - [X] Logout usuário.
+  - [X] Deletar usuário.
+  - [X] Atualizar senha.
+    
+  ### Categoria
+  
+  - [X] Criar categoria.
+  - [X] Listagem daa categorias.
 
 ## ROTAS
 
@@ -50,12 +57,12 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 
 | METODOS | ROTAS | DESCRIÇÃO |
 |---|---|---|
-| POST | taskflow/user/signup | Cadastro do usuário.|
-| POST | taskflow/user/login | Login do usuário. |
-| POST | taskflow/user/logout | Sair da conta. |
-| GET | taskflow/user/me | Dados do usuário. |
-| DELETE | taskflow/user/delete | Deletar usuário. |
-| PATCH | taskflow/user/updatePass | Atualizar senha. |
+| POST | /taskflow/user/signup | Cadastro do usuário.|
+| POST | /taskflow/user/login | Login do usuário. |
+| POST | /taskflow/user/logout | Sair da conta. |
+| GET | /taskflow/user/me | Dados do usuário. |
+| DELETE | /taskflow/user/delete | Deletar usuário. |
+| PATCH | /taskflow/user/updatePass | Atualizar senha. |
 
 ### Categoria
 
@@ -64,7 +71,7 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 | POST | /taskflow/category/create | Criação da categoria |
 | GET | /taskflow/category/list | Listagem das categorias |
 
-## TABELAS DO BANCO DE DADOS
+## EXECUÇÃO DAS TABELAS DO BANCO
 
 ### Acode mobile
 
@@ -158,6 +165,14 @@ Execute o comando abaixo no terminal.
 - [ ] CRUD atividades
 - [ ] Mais segurança contra ataques
 - [ ] Novas funcionalidades
+
+  ### ATUALIZAÇÃO DE AMANHÃ
+    - [ ] Resto do CRUD das categorias
+    - [ ] Começo do CRUD das atividades
+    - [ ] Atualização da documentação
+    - [ ] Limpar sessão expirada automaticamente após o login
+    - [ ] entre outros.
+    Amanhã ás 18:00 PM, Domingo 06/12/2026 V2.3.0.
 
 ## CONSIDERAÇÕES FINAIS
 
