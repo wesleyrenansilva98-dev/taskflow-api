@@ -4,6 +4,15 @@
 
  Taskflow Api é um organizador de tarefas por categorias, desenvolvida em **Node.js, Express e PostgreSql**, totalmente **open source**.
 
+## LAST UPDATE V2.2.1
+
+ - [X] Adicionado sessão do usuário.
+ - [X] Sessão do usuário agora e registrada no banco.
+ - [X] Ao deletar o usuário os itens relacionados a ele será excluido automaticamente.
+ - [X] Models da sessão totalmente open source.
+ - [X] Middleware de autenticação do usuário atualizado.
+ - [X] Adicionado criação de categorias.
+
 ## TECNOLOGIAS UTILIZADAS
 
  | TECNOLOGIAS | DESCRIÇÃO |

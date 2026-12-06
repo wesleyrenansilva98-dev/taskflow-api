@@ -6,6 +6,7 @@ import cookieParser from "cookie-parser";
 import { errHandler } from "../middlewares/global/errHandler.js";
 
 import user from "../routes/user/rts_user.js";
+import category from "../routes/category/rts_category.js";
 
 const app = express();
 
@@ -16,6 +17,7 @@ app.use(cors({
 app.use(helmet());
 app.use(express.json());
 app.use("/taskflow/user", user);
+app.use("/taskflow/category", category);
 app.use(errHandler);
 
 export default app;
