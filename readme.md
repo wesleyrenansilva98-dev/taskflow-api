@@ -12,6 +12,7 @@
  - [X] Models da sessão totalmente open source.
  - [X] Middleware de autenticação do usuário atualizado.
  - [X] Adicionado criação de categorias.
+ - [X] Adicionado listagem de categorias do usuário cada uma com as suas.
 
 ## TECNOLOGIAS UTILIZADAS
 
@@ -45,6 +46,8 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 
 ## ROTAS
 
+### Usuário
+
 | METODOS | ROTAS | DESCRIÇÃO |
 |---|---|---|
 | POST | taskflow/user/signup | Cadastro do usuário.|
@@ -53,6 +56,13 @@ As versões das dependências se encontram no arquivo `package.json`, elas são 
 | GET | taskflow/user/me | Dados do usuário. |
 | DELETE | taskflow/user/delete | Deletar usuário. |
 | PATCH | taskflow/user/updatePass | Atualizar senha. |
+
+### Categoria
+
+| METODOS | ROTAS | DESCRIÇÃO |
+|---|---|---|
+| POST | /taskflow/category/create | Criação da categoria |
+| GET | /taskflow/category/list | Listagem das categorias |
 
 ## TABELAS DO BANCO DE DADOS
 
